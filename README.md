@@ -1,1 +1,2 @@
-present
+__pycache__/
+.ipynb_checkpoints/
